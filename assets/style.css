@@ -71,6 +71,7 @@ nav.site a:hover, nav.site a[aria-current="page"] { color: var(--ink); }
   background: var(--blue); color: #fff;
 }
 @media (prefers-color-scheme: dark) { .button { color: #0f1420; } }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .price-note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
 
 .features { display: grid; gap: 14px; margin: 36px 0 20px; }
