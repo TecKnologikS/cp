@@ -9,7 +9,7 @@ MAIL = "support@tecknologiks.com"
 DOMAIN = "https://cp.tecknologiks.com/"
 # Price of the one-time Premium purchase: change it here only (the App Store shows the real price per country).
 PRICE = {"en": "$2.99", "fr": "2,99 €"}
-UPDATED = {"en": "November 20, 2026", "fr": "20 novembre 2026"}
+UPDATED = {"en": "December 8, 2026", "fr": "8 décembre 2026"}
 
 PAGES = {
     "en": {"home": "index.html", "privacy": "privacy.html", "support": "support.html", "legal": "legal.html"},
@@ -197,7 +197,7 @@ PRIVACY = {
 
       <h2>4. Location (“Around me” tab)</h2>
       <ul>
-        <li>The app asks for permission to use your location while you use it. It is used only to find your commune and its postal code. On Android, you can grant approximate or precise location, as you prefer: approximate is enough.</li>
+        <li>The app asks for permission to use your location while you use it. It is used only to find your commune and its postal code. On Android, you can grant approximate or precise location, as you prefer. With approximate location the app still works, but the commune found may be a neighbouring one, since many French communes cover only a few square kilometres.</li>
         <li>Your position is requested once when you open the “Around me” tab, and again if you tap “Locate again”. The app does not track you continuously.</li>
         <li>The position is not stored. A first answer is computed on your device from the embedded data. On Android, the position comes from the location service of the system itself, without Google Play services.</li>
         <li>When you are online, your position (latitude and longitude) is then sent to the <a href="https://geo.api.gouv.fr">Géo API</a> of the French State (<code>geo.api.gouv.fr</code>) to confirm the commune and its postal code, and the service receives the technical data of any web request, such as your IP address. If you are offline, nothing is sent. No other service receives your position from the app.</li>
@@ -293,7 +293,7 @@ PRIVACY = {
 
       <h2>4. Localisation (onglet « Autour de moi »)</h2>
       <ul>
-        <li>L’app demande l’autorisation d’utiliser ta position pendant que tu l’utilises. Elle sert uniquement à trouver ta commune et son code postal. Sur Android, tu peux accorder la position approximative ou précise, comme tu préfères : l’approximative suffit.</li>
+        <li>L’app demande l’autorisation d’utiliser ta position pendant que tu l’utilises. Elle sert uniquement à trouver ta commune et son code postal. Sur Android, tu peux accorder la position approximative ou précise, comme tu préfères. Avec la position approximative, l’app fonctionne aussi, mais la commune trouvée peut être une commune voisine : beaucoup de communes françaises ne font que quelques km².</li>
         <li>Ta position est demandée une fois à l’ouverture de l’onglet « Autour de moi », et de nouveau si tu touches « Relancer la localisation ». L’app ne te suit pas en continu.</li>
         <li>La position n’est pas enregistrée. Une première réponse est calculée sur ton appareil à partir des données embarquées. Sur Android, la position vient du service de localisation du système lui-même, sans les services Google Play.</li>
         <li>Quand tu es en ligne, ta position (latitude et longitude) est ensuite envoyée à l’<a href="https://geo.api.gouv.fr">API Géo</a> de l’État (<code>geo.api.gouv.fr</code>) pour confirmer la commune et son code postal, et ce service reçoit les données techniques de toute requête web, comme ton adresse IP. Hors ligne, rien n’est envoyé. Aucun autre service ne reçoit ta position depuis l’app.</li>
